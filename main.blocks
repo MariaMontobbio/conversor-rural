@@ -1,1 +1,129 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="d2atLlq}MWYCG4?P|?7P">lista de texto</variable></variables><block type="pxt-on-start" id="KJ32EAAx/(rl7VWJ/VaH" x="0" y="0"><statement name="HANDLER"><block type="set_current_tilemap" id="AMY2lSWYyR0T_)dfQ.T{"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="$:His{z?Ku}*F4*_1Er6"><field name="tilemap">tilemap`Home`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"nivel1"}}</data></shadow></value><next><block type="gameSplash" id="4_+=M4%sV1X`D%jMl4n%"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="title"><shadow type="text" id="z#ovB{iKTw1ESKgC7:,c"><field name="TEXT">Bienvenido al conversor de recusos</field></shadow></value><value name="subtitle"><shadow type="text" id="H/N}v(RU/$t_dmewPmXU"><field name="TEXT"></field></shadow></value><next><block type="function_call" id="}+x~Bzso;u*qxJiw~5+1"><mutation name="menu" functionid="Zep0HJ!5Q!i_4zJ8{y4j"></mutation></block></next></block></next></block></statement></block><block type="function_definition" id="I`ab=|2X{8p8VjAW:=YC" x="368" y="239"><mutation name="menu" functionid="Zep0HJ!5Q!i_4zJ8{y4j"></mutation><field name="function_name">menu</field><statement name="STACK"><block type="gamesetbackgroundcolor" id="-9Z9,LGdrCjW*(g`jm0t"><value name="color"><shadow type="colorindexpicker" id="J4~(?zD3nj{n+![3(!H+"><field name="index">15</field></shadow></value><next><block type="variables_set" id="?S7MV(PVU.qHsuTjOL``"><field name="VAR" id="d2atLlq}MWYCG4?P|?7P">lista de texto</field><value name="VALUE"><block type="lists_create_with" id="[b|#_JxConTQrT!xNk?1" inline="false"><mutation items="5" horizontalafter="3"></mutation><value name="ADD0"><shadow type="text" id="^]h.C3(6D~;~Q1YplBJ,"><field name="TEXT">Gallina</field></shadow></value><value name="ADD1"><shadow type="text" id="!2LH$XA~:8I+|0(Wp;bF"><field name="TEXT">patatas</field></shadow></value><value name="ADD2"><shadow type="text" id="z@D!(2,l1Xh0-$9B_dDo"><field name="TEXT">cabra</field></shadow></value><value name="ADD3"><shadow type="text" id="3xk!_iK?j=5ny6_0uO:)"><field name="TEXT">huevos</field></shadow></value><value name="ADD4"><shadow type="text" id="91gW4pN^}_AADFUTqjBh"><field name="TEXT">caballo</field></shadow></value></block></value><next><block type="game_show_long_text" id=",eqNW911#dRq/r7oeTaC"><field name="layout">DialogLayout.Full</field><value name="str"><shadow type="text" id="xpHtgH1~E/4;b$Bv*C}+"><field name="TEXT"></field></shadow><block type="variables_get" id="sq9P(un!Z1vIdOD0u@UV"><field name="VAR" id="d2atLlq}MWYCG4?P|?7P">lista de texto</field></block></value></block></next></block></next></block></statement></block></xml>
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="d2atLlq}MWYCG4?P|?7P">lista de texto</variable><variable id="]^P_NDf=gdUeFz}?f;lT">myMenu</variable><variable id=".r{8L!^!EF9;.$0J;l(7">items</variable><variable id="vv)HIOc-K|W[vMOlG/Lo">inventario</variable><variable id="e3%6lV!W$BWpC:%#_wPo">lista</variable><variable id="1J+sEed)UuQ|yL{w(kKe">mySprite</variable><variable type="KIND_SpriteKind" id="0nMhyEcC%F1j]E(j1w*_">Player</variable><variable type="KIND_SpriteKind" id="UL3[YAdF,_rWYnx1-EkG">Projectile</variable><variable type="KIND_SpriteKind" id="CY2A(,q^xKHaLjeGS}oq">Food</variable><variable type="KIND_SpriteKind" id="W@_isk]QduGTEce=jF#*">Enemy</variable><variable type="KIND_SpriteKind" id="%yR`fcjip~jh:;UG+yXp">MiniMenu</variable><variable type="KIND_SpriteKind" id="%/MZ;cb#x1y-nyGGrlyp">item</variable></variables><block type="pxt-on-start" id="KJ32EAAx/(rl7VWJ/VaH" x="0" y="0"><statement name="HANDLER"><block type="set_current_tilemap" id="AMY2lSWYyR0T_)dfQ.T{"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="$:His{z?Ku}*F4*_1Er6"><field name="tilemap">tilemap`Home`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"nivel1"}}</data></shadow></value><next><block type="game_show_long_text" id="Q`#yjQ0XownIQ=Fu`A9a"><field name="layout">DialogLayout.Center</field><value name="str"><shadow type="text" id="R45(lW+}1yi5uv8WzZ0x"><field name="TEXT">Bienvenido al conversor de recursos</field></shadow></value><next><block type="function_call" id="}+x~Bzso;u*qxJiw~5+1"><mutation name="menu" functionid="Zep0HJ!5Q!i_4zJ8{y4j"></mutation></block></next></block></next></block></statement></block><block type="function_definition" id="I`ab=|2X{8p8VjAW:=YC" x="12" y="361"><mutation name="menu" functionid="Zep0HJ!5Q!i_4zJ8{y4j"></mutation><field name="function_name">menu</field><statement name="STACK"><block type="gamesetbackgroundcolor" id="-9Z9,LGdrCjW*(g`jm0t"><value name="color"><shadow type="colorindexpicker" id="J4~(?zD3nj{n+![3(!H+"><field name="index">15</field></shadow></value><next><block type="variables_set" id="m?GO/$]#;ct+)kByV)ET"><field name="VAR" id=".r{8L!^!EF9;.$0J;l(7">items</field><value name="VALUE"><shadow type="math_number" id="PjI.!Y~@,CQnTbg{0%J*"><field name="NUM">0</field></shadow><block type="lists_create_with" id=":Q6OV?d)k:LFsV3XrXf/" inline="false"><mutation items="5" horizontalafter="3"></mutation><value name="ADD0"><shadow type="text" id="mXt.VkV+p:%7rJ6KnKoA"><field name="TEXT">a</field></shadow><block type="mini_menu_create_menu_item" id=")]8aXFL%?]|:6vDEk^hH"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="1" _input_init="true"></mutation><value name="text"><shadow type="text" id="ogG|x3J*DI#@_!,dp7|f"><field name="TEXT">Gallina</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="r+Vx5k{=pIQbo8O^XX6?"><field name="img">img`
+. . . . . . . . . . b 5 b . . . 
+. . . . . . . . . b 5 b . . . . 
+. . . . . . b b b b b b . . . . 
+. . . . . b b 5 5 5 5 5 b . . . 
+. . . . b b 5 d 1 f 5 5 d f . . 
+. . . . b 5 5 1 f f 5 d 4 c . . 
+. . . . b 5 5 d f b d d 4 4 . . 
+. b b b d 5 5 5 5 5 4 4 4 4 4 b 
+b d d d b b d 5 5 4 4 4 4 4 b . 
+b b d 5 5 5 b 5 5 5 5 5 5 b . . 
+c d c 5 5 5 5 d 5 5 5 5 5 5 b . 
+c b d c d 5 5 b 5 5 5 5 5 5 b . 
+. c d d c c b d 5 5 5 5 5 d b . 
+. . c b d d d d d 5 5 5 b b . . 
+. . . c c c c c c c c b b . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="KOr|u)#_G?@n2;0`=.t5"><field name="BOOL">FALSE</field></shadow></value></block></value><value name="ADD1"><shadow type="text" id="xeqZz]VltbZ?S@~mgB_9"><field name="TEXT">b</field></shadow><block type="mini_menu_create_menu_item" id="CFBtBf*lx:VAw-Cnh3IH"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="1" _input_init="true"></mutation><value name="text"><shadow type="text" id="ftj;ztU11%GQtEb?gJU4"><field name="TEXT">Patatas</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="_5Nx,AJA{U+GRqwUhE?9"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="C{}^F!;+SqP+;qK7mWAh"><field name="BOOL">FALSE</field></shadow></value></block></value><value name="ADD2"><shadow type="text" id="f.Xe[f{[XDVX8hL65K2$"><field name="TEXT">c</field></shadow><block type="mini_menu_create_menu_item" id="@+bE9!km%WsET]rM]}58"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="1" _input_init="true"></mutation><value name="text"><shadow type="text" id="u{06#UyAJ?B{7XkBV%;g"><field name="TEXT">Cabra</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="WN,S@BUlh_O^=bTJ0$i("><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="]=HF5v+${wl4Gj}HO*=K"><field name="BOOL">FALSE</field></shadow></value></block></value><value name="ADD3"><shadow type="text" id="./_e+N/n@dPL${_0lv~S"><field name="TEXT"></field></shadow><block type="mini_menu_create_menu_item" id="V8q:JzrkTorGlzBhuZMm"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="1" _input_init="true"></mutation><value name="text"><shadow type="text" id="b!o44/Pa2`XVE2;]y~RI"><field name="TEXT">Huevos</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="d$U6L7gz~$HPrkk;t4xN"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . b b b b . . . . . . 
+. . . . b b 1 1 1 1 b b . . . . 
+. . . . b 1 1 1 3 3 1 b . . . . 
+. . . b 1 1 1 1 3 3 3 1 b . . . 
+. . . b 1 1 3 1 1 3 3 1 b . . . 
+. . b d 1 1 1 1 1 1 1 1 d b . . 
+. . b d 3 3 1 1 1 1 1 1 d b . . 
+. . b b 3 3 1 1 1 1 3 3 d b . . 
+. . c b b d 1 1 1 3 3 b d c . . 
+. . c d d d d d d b b b d c . . 
+. . c b d d b b d b b d b c . . 
+. . . c d d b b d d d d c . . . 
+. . . . c b d d d d b c . . . . 
+. . . . . c c c c c c . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="+qZs,CyQX?DCOY8DdLvP"><field name="BOOL">TRUE</field></shadow></value></block></value><value name="ADD4"><shadow type="text" id="No9u2lruHHYxSG3u|BFk"><field name="TEXT"></field></shadow><block type="mini_menu_create_menu_item" id="sH]~_%K%@HpBXQHmdW/l"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="1" _input_init="true"></mutation><value name="text"><shadow type="text" id="2~(K3=0SsH@s^=3$dB5m"><field name="TEXT">Caballo</field></shadow></value><value name="image"><shadow type="screen_image_picker" id="oOF-R,[]#+f[SO@xBvgu"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="disabled"><shadow type="logic_boolean" id="Ab$8z/+qL|{ZTAt0j|_Y"><field name="BOOL">TRUE</field></shadow></value></block></value></block></value><next><block type="variables_set" id="p!;IDY?QM4,5h,2_~aFf"><field name="VAR" id="]^P_NDf=gdUeFz}?f;lT">myMenu</field><value name="VALUE"><shadow type="math_number" id="mPEU;Hk[uvEV`keqFaza"><field name="NUM">0</field></shadow><block type="mini_menu_create_menu_from_array" id="%;*^;Qf.n`-6{z^YDo5["><value name="items"><block type="variables_get" id="V)Tof,.jpVbq0,X51vcC"><field name="VAR" id=".r{8L!^!EF9;.$0J;l(7">items</field></block></value></block></value><next><block type="mini_menu_set_menu_title_new" id="e{},q0GeN`Zu!n/Qk}D="><value name="menu"><block type="variables_get" id="4tFNHChr+f0(KJm^[6A]"><field name="VAR" id="]^P_NDf=gdUeFz}?f;lT">myMenu</field></block></value><value name="title"><shadow type="text" id="!E.JjmHX/mv.odz3Hn+3"><field name="TEXT">Items</field></shadow></value><next><block type="mini_menu_set_menu_frame_new" id="{B]POxr2GKI~#jCJ3w-H"><value name="menu"><block type="variables_get" id="!/b;NC|St,`zE?zV$c$)"><field name="VAR" id="]^P_NDf=gdUeFz}?f;lT">myMenu</field></block></value><value name="frame"><shadow type="dialog_image_picker" id="9LK*CPm{McG7uh5RH.)Y"><field name="img">img`
+...cc..............................cc.....
+..c55c..bbbb...bbbbb...bbbbb......c55c....
+.cb55bcbdddbbbbbdddbbbbbdddbbbbbbcb55bc...
+b555555bbdddb111bdddb111bdddb11db555555b..
+bb5555bbbbdb11111bdb11111bdb1111bb5555bb..
+cb5555bcddd11111ddd11111ddd11111cb5555bc..
+.c5bb5c1111d111d111d111d111d111ddc5bb5c...
+.cbbbbc11111111111111111111111111cbbbbc...
+..b1111111111111111111111111111111dddbb...
+..b11111111111111111111111111111111dbbdb..
+..bb1111111111111111111111111111111dbddb..
+.bbdb1d1111111111111111111111111111ddddb..
+.bdddd1111111111111111111111111111d1bdbb..
+.bddbd1111111111111111111111111111111bb...
+.bdb1d11111111111111111111111111111111b...
+.bb111d1111111111111111111111111111111b...
+..b1111111111111111111111111111111d111bb..
+..b11111111111111111111111111111111d1bdb..
+..bb1111111111111111111111111111111dbddb..
+.bbdb1d1111111111111111111111111111ddddb..
+.bdddd1111111111111111111111111111d1bdbb..
+.bddbd1111111111111111111111111111111bb...
+.bdb1d11111111111111111111111111111111b...
+.bb111d1111111111111111111111111111111b...
+..b1111111111111111111111111111111d111bb..
+..b11111111111111111111111111111111d1bdb..
+..bb1111111111111111111111111111111dbddb..
+.bbdb1d1111111111111111111111111111ddddb..
+.bdddd1111111111111111111111111111d1bdbb..
+.bddbd1111111111111111111111111111111bb...
+.bdbb111111111111111111111111111111111b...
+.bbbd111111111111111111111111111111111b...
+..bcc11111111111111111111111111111dccdb...
+..c55c1111111d111d111d111d111d1111c55cb...
+.cb55bcdd11111ddd11111ddd11111dddcb55bc...
+b555555bd1111bdb11111bdb11111bdbb555555b..
+bb5555bbdd11bdddb111bdddb111bdddbb5555bb..
+cb5555bcbbbbbbdddbbbbbdddbbbbbddcb5555bc..
+.c5bb5c......bbbbb...bbbbb...bbbbc5bb5c...
+.cbbbbc..........................cbbbbc...
+..........................................
+..........................................
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><next><block type="spritesetpos" id="Sjf:[@FA0yNclvrnBlZ9"><value name="sprite"><block type="variables_get" id="TuSjsxZHCcYdQi*9nXr;"><field name="VAR" id=".r{8L!^!EF9;.$0J;l(7">items</field></block></value><value name="x"><shadow type="positionPicker" id="1cZ#D]m:kC$x:(?|-6~,"><field name="index">80</field></shadow></value><value name="y"><shadow type="positionPicker" id="MiK7:vRi^?0f_.6E.Kx}"><field name="index">60</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
